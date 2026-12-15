@@ -1,0 +1,131 @@
+{
+  "n_scenarios": 60,
+  "n_clusters": 15,
+  "real_data": {
+    "v1 (det-v1 + SafeRule)": {
+      "success_rate": 0.85,
+      "wilson_95": [
+        0.7389,
+        0.919
+      ],
+      "episode_bootstrap_95": [
+        0.75,
+        0.9333
+      ],
+      "cluster_bootstrap_95": [
+        0.75,
+        0.9333
+      ],
+      "width": {
+        "wilson": 0.1802,
+        "episode": 0.1833,
+        "cluster": 0.1833
+      },
+      "icc": 0.0153,
+      "design_effect": 1.0459
+    },
+    "v2_monolith (det-v2 + PercMLP)": {
+      "success_rate": 0.4666666666666667,
+      "wilson_95": [
+        0.3463,
+        0.5911
+      ],
+      "episode_bootstrap_95": [
+        0.35,
+        0.5833
+      ],
+      "cluster_bootstrap_95": [
+        0.3167,
+        0.6167
+      ],
+      "width": {
+        "wilson": 0.2448,
+        "episode": 0.2333,
+        "cluster": 0.3
+      },
+      "icc": 0.1277,
+      "design_effect": 1.3832
+    },
+    "v2_staged_patch (det-v2 vá + PercMLP_plus)": {
+      "success_rate": 0.9833333333333333,
+      "wilson_95": [
+        0.9114,
+        0.9971
+      ],
+      "episode_bootstrap_95": [
+        0.95,
+        1.0
+      ],
+      "cluster_bootstrap_95": [
+        0.95,
+        1.0
+      ],
+      "width": {
+        "wilson": 0.0856,
+        "episode": 0.05,
+        "cluster": 0.05
+      },
+      "icc": 0.0,
+      "design_effect": 1.0
+    }
+  },
+  "coverage_experiment": {
+    "0.0": {
+      "setup": {
+        "n_clusters": 15,
+        "per_cluster": 4,
+        "true_p": 0.8,
+        "true_icc": 0.0,
+        "replications": 300
+      },
+      "coverage": {
+        "wilson": 0.9666666666666667,
+        "episode_bootstrap": 0.96,
+        "cluster_bootstrap": 0.92
+      },
+      "mean_width": {
+        "wilson": 0.1965843458200981,
+        "episode_bootstrap": 0.1946138888888888,
+        "cluster_bootstrap": 0.1875236111111111
+      }
+    },
+    "0.3": {
+      "setup": {
+        "n_clusters": 15,
+        "per_cluster": 4,
+        "true_p": 0.8,
+        "true_icc": 0.3,
+        "replications": 300
+      },
+      "coverage": {
+        "wilson": 0.8766666666666667,
+        "episode_bootstrap": 0.85,
+        "cluster_bootstrap": 0.9233333333333333
+      },
+      "mean_width": {
+        "wilson": 0.1961208912048327,
+        "episode_bootstrap": 0.19506249999999994,
+        "cluster_bootstrap": 0.26080833333333325
+      }
+    },
+    "0.6": {
+      "setup": {
+        "n_clusters": 15,
+        "per_cluster": 4,
+        "true_p": 0.8,
+        "true_icc": 0.6,
+        "replications": 300
+      },
+      "coverage": {
+        "wilson": 0.7733333333333333,
+        "episode_bootstrap": 0.75,
+        "cluster_bootstrap": 0.8866666666666667
+      },
+      "mean_width": {
+        "wilson": 0.19124988750052616,
+        "episode_bootstrap": 0.18776527777777774,
+        "cluster_bootstrap": 0.30633333333333324
+      }
+    }
+  }
+}

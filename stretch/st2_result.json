@@ -1,0 +1,182 @@
+{
+  "planner": "PercMLP_plus",
+  "budget_per_method": 120,
+  "fail_definition": "collided or min_ttc < 0.4s",
+  "delay_0_200ms": {
+    "box": {
+      "lo": [
+        1.4,
+        0.6,
+        0.0
+      ],
+      "hi": [
+        2.0,
+        3.5,
+        0.2
+      ]
+    },
+    "aggregate": {
+      "mc": {
+        "mean_failures_found": 21.95,
+        "mean_first_failure_eval": 7.45,
+        "runs_with_failure": 20,
+        "mean_best_J": 0.0,
+        "mean_best_delay_s": 0.1051
+      },
+      "cem": {
+        "mean_failures_found": 92.65,
+        "mean_first_failure_eval": 3.1,
+        "runs_with_failure": 20,
+        "mean_best_J": 0.0,
+        "mean_best_delay_s": 0.12310000000000001
+      }
+    },
+    "example_cem_run": {
+      "n_evals": 120,
+      "n_failures": 95,
+      "first_failure_at": 5,
+      "best_J": 0.0,
+      "best_x": {
+        "v_init": 2.0,
+        "gap_cut": 0.888,
+        "extra_delay_s": 0.099
+      }
+    },
+    "failure_rate_ratio_cem_over_mc": 4.220956719817768
+  },
+  "delay_0_800ms": {
+    "box": {
+      "lo": [
+        1.4,
+        0.6,
+        0.0
+      ],
+      "hi": [
+        2.0,
+        3.5,
+        0.8
+      ]
+    },
+    "aggregate": {
+      "mc": {
+        "mean_failures_found": 50.15,
+        "mean_first_failure_eval": 2.4,
+        "runs_with_failure": 20,
+        "mean_best_J": 0.0,
+        "mean_best_delay_s": 0.4934
+      },
+      "cem": {
+        "mean_failures_found": 101.6,
+        "mean_first_failure_eval": 2.0,
+        "runs_with_failure": 20,
+        "mean_best_J": 0.0,
+        "mean_best_delay_s": 0.57345
+      }
+    },
+    "example_cem_run": {
+      "n_evals": 120,
+      "n_failures": 104,
+      "first_failure_at": 3,
+      "best_J": 0.0,
+      "best_x": {
+        "v_init": 2.0,
+        "gap_cut": 1.458,
+        "extra_delay_s": 0.548
+      }
+    },
+    "failure_rate_ratio_cem_over_mc": 2.0259222333000997
+  },
+  "rare_gap_ge_1.4_delay_0_200ms": {
+    "box": {
+      "lo": [
+        1.4,
+        1.4,
+        0.0
+      ],
+      "hi": [
+        2.0,
+        3.5,
+        0.2
+      ]
+    },
+    "aggregate": {
+      "mc": {
+        "mean_failures_found": 0.0,
+        "mean_first_failure_eval": 121.0,
+        "runs_with_failure": 0,
+        "mean_best_J": 0.5510766070574202,
+        "mean_best_delay_s": 0.1739
+      },
+      "cem": {
+        "mean_failures_found": 0.0,
+        "mean_first_failure_eval": 121.0,
+        "runs_with_failure": 0,
+        "mean_best_J": 0.48074205930694003,
+        "mean_best_delay_s": 0.18805000000000002
+      }
+    },
+    "example_cem_run": {
+      "n_evals": 120,
+      "n_failures": 0,
+      "first_failure_at": null,
+      "best_J": 0.4690079483403356,
+      "best_x": {
+        "v_init": 2.0,
+        "gap_cut": 1.4,
+        "extra_delay_s": 0.194
+      }
+    },
+    "failure_rate_ratio_cem_over_mc": null
+  },
+  "rare_gap_ge_1.4_delay_0_800ms": {
+    "box": {
+      "lo": [
+        1.4,
+        1.4,
+        0.0
+      ],
+      "hi": [
+        2.0,
+        3.5,
+        0.8
+      ]
+    },
+    "aggregate": {
+      "mc": {
+        "mean_failures_found": 27.05,
+        "mean_first_failure_eval": 4.7,
+        "runs_with_failure": 20,
+        "mean_best_J": 0.0,
+        "mean_best_delay_s": 0.6835500000000001
+      },
+      "cem": {
+        "mean_failures_found": 94.35,
+        "mean_first_failure_eval": 3.0,
+        "runs_with_failure": 20,
+        "mean_best_J": 0.0,
+        "mean_best_delay_s": 0.7515500000000002
+      }
+    },
+    "example_cem_run": {
+      "n_evals": 120,
+      "n_failures": 100,
+      "first_failure_at": 5,
+      "best_J": 0.0,
+      "best_x": {
+        "v_init": 2.0,
+        "gap_cut": 1.968,
+        "extra_delay_s": 0.8
+      }
+    },
+    "failure_rate_ratio_cem_over_mc": 3.4879852125693156
+  },
+  "delay_sensitivity_at_v2.0_gap1.0": {
+    "0.0": 0.392,
+    "0.1": 0.175,
+    "0.2": 0.0,
+    "0.3": 0.0,
+    "0.4": 0.0,
+    "0.6": 0.0,
+    "0.8": 0.0
+  }
+}
